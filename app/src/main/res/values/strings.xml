@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">FlowDay AI</string>
+    <string name="app_tagline">Adaptive Daily Routine Architect</string>
+    <string name="cd_reset_day">Reset daily plan</string>
+    <string name="cd_clear_brain_dump">Clear brain dump text</string>
+    <string name="cd_empty_illustration">Sunlit minimalist planner desk illustration</string>
+    <string name="cd_toggle_reasoning">Toggle AI scheduling reasoning</string>
+    <string name="section_presets_title">Try a 1-Click Scenario</string>
+    <string name="section_brain_dump_title">Brain Dump Your Day</string>
+    <string name="brain_dump_placeholder">e.g., Finish assignment 2 hrs, gym 45 mins, cook dinner, feeling low energy in the afternoon...</string>
+    <string name="section_profile_title">Routine Mode</string>
+    <string name="section_energy_title">Current Energy</string>
+    <string name="section_hours_title">Active Window</string>
+    <string name="label_wake_time">Wake</string>
+    <string name="label_sleep_time">Sleep</string>
+    <string name="action_generate_schedule">Generate Adaptive Schedule</string>
+    <string name="action_generating_schedule">Designing your day…</string>
+    <string name="section_replan_title">I Fell Behind / Re-Plan My Day</string>
+    <string name="replan_subtitle">Enter a delay or surprise errand and FlowDay AI will dynamically re-balance your remaining blocks.</string>
+    <string name="replan_placeholder">e.g., Lost 2 hours in the morning or unexpected errand at 3 PM</string>
+    <string name="action_rebalance">Re-Balance Schedule</string>
+    <string name="action_rebalancing">Re-balancing schedule…</string>
+    <string name="metric_focus_hours">Focus Hours</string>
+    <string name="metric_break_buffer">Break &amp; Buffer</string>
+    <string name="metric_feasibility">Feasibility</string>
+    <string name="empty_timeline_title">Your adaptive timeline starts here</string>
+    <string name="empty_timeline_subtitle">Dump your tasks, deadlines, and energy notes in plain English—or tap a sample preset to watch FlowDay AI build a realistic, energy-aligned schedule.</string>
+    <string name="section_deferred_title">Deferred to Tomorrow</string>
+    <string name="section_replan_summary_title">What Changed &amp; Why</string>
+    <string name="label_ai_reasoning">AI Reasoning</string>
+    <string name="label_adjusted">Adjusted</string>
+    <string name="action_retry">Retry</string>
+    <string name="dialog_confirm">Set Time</string>
+    <string name="dialog_cancel">Cancel</string>
+</resources>

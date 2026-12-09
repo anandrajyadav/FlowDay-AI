@@ -1,0 +1,6 @@
+{
+  "name": "FlowDay AI",
+  "description": "An adaptive AI daily routine planner that turns plain-English brain dumps into energy-aware schedules and dynamically re-balances your day when disruptions happen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
