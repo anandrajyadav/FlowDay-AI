@@ -61,7 +61,14 @@
 ## 🚀 Running Locally (Optional)
 If you wish to run the exported repository locally:
 
+
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/anandrajyadav/FlowDay-AI.git](https://github.com/anandrajyadav/FlowDay-AI.git)
+   git clone [https://github.com/anandrajyadav/FlowDay-AI.git]
+
+   (https://github.com/anandrajyadav/FlowDay-AI.git)
    cd FlowDay-AI
+
+   ## 👥 Team
+* **Anand Raj Yadav** — Concept, AI Workflow & Prompt Architecture, Backend Integration
+* **Shruti Ravindra Gaikwad** — Frontend UI/UX, Edge-Case Testing & Documentation
